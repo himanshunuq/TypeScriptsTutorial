@@ -45,7 +45,7 @@ class chai implements cupSize {
   size: "small" | "medium" | "large" = "large";
 }
 
-// eg:
+// eg: literal type
 type TeaType = "masala" | "Ginder" | "leamon";
 
 function orderChai(t: TeaType) {
@@ -69,3 +69,18 @@ const cup: MasalaChaiCreate = {
   teaLeaves: 2,
   masalaSpoon: 1,
 };
+
+// eg:
+
+type config = {
+  readonly appName: string;
+  version: number;
+};
+
+const cfg: config = {
+  appName: "Data Dynamic",
+  version: 11,
+};
+
+cfg.version = 12;
+// cfg.appName="DD stage" .  <--- not allow due to readonly only one time assign
