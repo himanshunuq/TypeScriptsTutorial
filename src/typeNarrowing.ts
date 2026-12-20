@@ -113,3 +113,12 @@ function CustomerOderChai(imVariable:chaiHoMayBe){
         return "out of stock due wrong order"
     }
 }
+
+
+// eg of array let intially we dont knwo why dataype is coming on array 
+
+function arrayCheck(arr:unknown):arr is string[]{
+    return (
+         false
+    )
+}
