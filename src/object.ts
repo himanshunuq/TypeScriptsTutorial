@@ -47,3 +47,26 @@ const obj: User = {
   userName: "himanshu shekhar",
   password: "123fdsr",
 };
+
+// separation
+
+type Item = {
+  name: string;
+  quantity: number;
+};
+type Address = {
+  street: string;
+  pincode: number;
+};
+
+type order = {
+  id: string;
+  item: Item[];
+  address: Address[];
+};
+
+const obj2: order = {
+  id: "A101",
+  item: [{ name: "loosfit", quantity: 2 }],
+  address: [{ street: "blr", pincode: 1234 }],
+};
