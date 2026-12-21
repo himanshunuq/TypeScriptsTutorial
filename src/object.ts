@@ -70,3 +70,59 @@ const obj2: order = {
   item: [{ name: "loosfit", quantity: 2 }],
   address: [{ street: "blr", pincode: 1234 }],
 };
+
+// partially
+
+type cloths = {
+  name: string;
+  price: number;
+  color: string;
+  size: string;
+};
+
+const purchase = (ordering: Partial<cloths>) => {
+  console.log(`checking the cloths by user ${ordering}`);
+};
+
+purchase({ size: "medium" });
+purchase({ color: "Green" });
+purchase({});
+
+type cloths22 = {
+  name?: string;
+  price?: number;
+  color: string;
+  size: string;
+};
+
+const purchase22 = (ordering22: Required<cloths22>) => {
+  console.log(`checking the cloths by user ${ordering22}`);
+};
+
+purchase22({ name: "cho", price: 200, color: "red", size: "L" });
+
+type pickkking = {
+  name: string;
+  price: number;
+  isHot: boolean;
+};
+
+type BasicChaiInfo = Pick<pickkking, "isHot" | "price">;
+
+const chaiInfo: BasicChaiInfo = {
+  isHot: true,
+  price: 34,
+};
+
+type chaiNew = {
+  name: string;
+  price: number;
+  isHot: boolean;
+  secretIngredients: string;
+};
+
+type PublicChai = Omit<chaiNew, "secretIngredients">;
+
+const printing = (u: PublicChai) => {
+  console.log("checking printing", u); // yaha pe name, price, ishot hi aaye ga due to omit
+};

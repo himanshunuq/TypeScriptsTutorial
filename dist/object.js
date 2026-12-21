@@ -28,4 +28,21 @@ const obj2 = {
     item: [{ name: "loosfit", quantity: 2 }],
     address: [{ street: "blr", pincode: 1234 }],
 };
+const purchase = (ordering) => {
+    console.log(`checking the cloths by user ${ordering}`);
+};
+purchase({ size: "medium" });
+purchase({ color: "Green" });
+purchase({});
+const purchase22 = (ordering22) => {
+    console.log(`checking the cloths by user ${ordering22}`);
+};
+purchase22({ name: "cho", price: 200, color: "red", size: "L" });
+const chaiInfo = {
+    isHot: true,
+    price: 34,
+};
+const printing = (u) => {
+    console.log("checking printing", u); // yaha pe name, price, ishot hi aaye ga due to omit
+};
 //# sourceMappingURL=object.js.map
