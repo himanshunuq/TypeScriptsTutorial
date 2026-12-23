@@ -68,3 +68,19 @@ function chaiBanaDe(order: string) {
 }
 
 chaiBanaDe(ChaiTT.Masala);
+
+enum RandomEnum {
+  id = 1,
+  name = "chai",
+}
+
+const enum Sugar {
+  low = 1,
+  medium = 2,
+  high = 3,
+}
+
+const s = Sugar.high;
+
+const t: [string, number] = ["chai", 10];
+t.push("extra");
